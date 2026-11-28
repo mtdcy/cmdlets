@@ -3,10 +3,10 @@
 # shellcheck disable=SC2034
 libs_name=act
 libs_lic="MIT"
-libs_ver=0.2.98
+libs_ver=0.2.99
 libs_rev=1
 libs_url=https://github.com/nektos/act/archive/refs/tags/v$libs_ver.tar.gz
-libs_sha=4e572417b47a2bed56663d5a06ce60f6aa90e1cb4f6e103b9cae0dee852a0ca5
+libs_sha=4dd92764a93c82e8a6a088424677b8eac4f77456e52d3de2b91bb9b21f43232c
 
 libs_args=(
 )
