@@ -3,10 +3,10 @@
 # shellcheck disable=SC2034
 libs_name=lazygit
 libs_lic="MIT"
-libs_ver=0.66.3
+libs_ver=0.67.0
 libs_rev=1
 libs_url=https://github.com/jesseduffield/lazygit/archive/refs/tags/v$libs_ver.tar.gz
-libs_sha=49e80d28e03e53048105f6ebb5afefbe5caacffa8549347d8a59eab3a00dafe1
+libs_sha=759a1dc5163db5ce86dbeff9eb5b9bd9c38304ba65e9e6733af533f1671f07fd
 
 # configure args
 libs_args=(
