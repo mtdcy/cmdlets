@@ -3,7 +3,8 @@
 libs_targets=(! windows) # no prebuilts for windows
 
 # shellcheck disable=SC2034
-libs_ver=0.11.0
+libs_ver=0.12.0
+libs_rev=1
 libs_lic=GPLv3
 
 _suffix=v$libs_ver
