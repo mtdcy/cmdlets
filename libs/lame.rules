@@ -2,9 +2,10 @@
 
 # shellcheck disable=SC2034
 libs_lic="LGPLv2+"
-libs_ver=4.0
+libs_ver=4.1
+libs_rev=1
 libs_url=https://sourceforge.net/projects/lame/files/lame/$libs_ver/lame-$libs_ver.tar.gz
-libs_sha=3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb
+libs_sha=9e429838b6f7d222c1c8b13aba22adf51a3dbb5e85ef835a1a9dc3d17967bb11
 
 #libs_depends=(ncurses)
 

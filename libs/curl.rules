@@ -3,10 +3,10 @@
 # shellcheck disable=SC2034
 libs_desc="Get a file from an HTTP, HTTPS or FTP server"
 libs_lic="curl"
-libs_ver=8.23.0
+libs_ver=8.24.0
 libs_rev=1
 libs_url=https://github.com/curl/curl/releases/download/curl-${libs_ver//./_}/curl-$libs_ver.tar.bz2
-libs_sha=95b22eb32bf6d1fa6e3e9463bdb61cece3efc56d86576a9b3cbd428246a6d854
+libs_sha=ceb3210eb2fb7b7fe7f461fb128da4eb7e71214717d7418ecfd01149041e7822
 #libs_deps=(zlib zstd brotli libidn2 ngtcp2 nghttp2 nghttp3 libssh2 openssl)
 libs_deps=(zlib zstd brotli libidn2 nghttp2 libssh2 mbedtls)
 

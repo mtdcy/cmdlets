@@ -1,10 +1,10 @@
 # Cryptographic library based on the code from GnuPG
 #
 # shellcheck disable=SC2034
-libs_ver=1.12.4
+libs_ver=1.12.5
 libs_rev=1
 libs_url=https://github.com/gpg/libgcrypt/archive/refs/tags/libgcrypt-$libs_ver.tar.gz
-libs_sha=236c50d0d07743cf57ceafe8e044dfd5d8ff38e4dc04a4313814a97d989dfcc3
+libs_sha=48abcf4de4ad53288daf0e032cd10d0a29043bd6c98985129cc998b4af1dd04e
 libs_dep=(libxml2 libgpg-error)
 
 libs_args=(
