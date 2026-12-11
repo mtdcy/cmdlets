@@ -5,10 +5,10 @@
 libs_targets=(! windows)
 
 # shellcheck disable=SC2034,SC2248
-libs_ver=29.10.1
+libs_ver=29.10.2
 libs_rev=1
 libs_url=https://github.com/docker/cli/archive/refs/tags/v$libs_ver.tar.gz
-libs_sha=64701a1a4a2d3906f43809cd7b8636246e73432715d1fb279c35b18bca0e4b76
+libs_sha=484b866122bdd9a6487cba611b1dc8cd0fa1f5103555ea6fcfd313f3350b486b
 
 compose_ver=5.0.2
 buildx_ver=0.31.1
