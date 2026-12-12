@@ -90,6 +90,9 @@ if test -n "$_ZIG_TARGET"; then
             -c | *.h | *.c | *.cc | *.cpp | *.s | *.S)
                 has_source_files=true
                 ;;
+            -march=* | -mcpu=* | -m32)
+                has_cpu_arch=true
+                ;;
         esac
     done
 
@@ -120,6 +123,14 @@ if test -n "$_ZIG_TARGET"; then
                 ;;
         esac
     done
+
+    # enable evex512 for x86_64 targets
+    case "$_ZIG_TARGET" in
+        x86_64-*)
+            test -n "$has_cpu_arch" || _ZIG_TARGET+=" -mevex512"
+            ;;
+    esac
+
     set -- "${args[@]}"
     unset args
 
