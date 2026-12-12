@@ -558,8 +558,10 @@ _init_target() {
     _target_ldflags -static-libgcc
     # Security: FULL RELRO
     _target_ldflags -Wl,-z,relro,-z,now
+
+    # FIXME: _target_cflags 不能正确检测到 warning, 导致 gcc 测试时误报
     # warning: argument unused during compilation: 'xxx'
-    _target_cflags -Wno-unused-command-line-argument
+    #_target_cflags -Wno-unused-command-line-argument
 
     # target flags
     case "$_TARGET" in
