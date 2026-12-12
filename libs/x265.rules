@@ -2,13 +2,13 @@
 
 # shellcheck disable=SC2034
 libs_lic="GPL-2.0"
-libs_ver=4.3
+libs_ver=4.4
 libs_rev=1
 libs_url=(
     https://github.com/Multicorewareinc/x265/releases/download/$libs_ver/x265_$libs_ver.tar.gz
     http://ftp.videolan.org/pub/videolan/x265/x265_$libs_ver.tar.gz
 )
-libs_sha=83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121
+libs_sha=b33b181351b004994cc02a92b4d24f389c2d666caf5edb8a96a43422e0989aee
 
 HIGH_BIT_DEPTH=0
 
@@ -35,8 +35,8 @@ fi
 # cmake 4 workaround, from homebrew
 # report AppleClang as Clang
 #libs_patches=(
-#    https://api.bitbucket.org/2.0/repositories/multicoreware/x265_git/diff/b354c009a60bcd6d7fc04.34.300a1ee9c45c167
-#    https://api.bitbucket.org/2.0/repositories/multicoreware/x265_git/diff/51ae8e922bcc4586ad4.30812072289af914.3a8
+#    https://api.bitbucket.org/2.0/repositories/multicoreware/x265_git/diff/b354c009a60bcd6d7fc04.44.400a1ee9c45c167
+#    https://api.bitbucket.org/2.0/repositories/multicoreware/x265_git/diff/51ae8e922bcc4586ad4.40812072289af914.4a8
 #)
 
 # shellcheck disable=SC2015
