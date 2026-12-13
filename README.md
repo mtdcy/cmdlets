@@ -78,6 +78,10 @@ export DOCKER_PLATFORM=linux/amd64  # linux/amd64 or linux/arm64
 
 # Build
 make zlib
+
+# Build with zig cc (experimental)
+export CMDLET_TARGET=$(uname -m)-linux-gnu
+export CMDLET_ZIG=y
 ```
 
 ### Build on Remote Machine
