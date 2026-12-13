@@ -190,16 +190,19 @@ for v in ${FFMPEG_VARS//,/ }; do
             # TODO: Vulkan
             ;;
         ffplay)
-            if is_cygwin || is_mingw; then
-                slogw "no ffplay for cygwin|mingw"
-            else
-                libs_deps+=(sdl2)
-                libs_args+=(
-                    --enable-ffplay
-                    --enable-sdl2
-                    --enable-outdevs
-                )
-            fi
+            # no ffplay for cygwin|mingw
+            case "$LIBS_TARGET" in
+                cygwin | windows)
+                    ;;
+                *)
+                    libs_deps+=(sdl2)
+                    libs_args+=(
+                        --enable-ffplay
+                        --enable-sdl2
+                        --enable-outdevs
+                    )
+                    ;;
+            esac
             ;;
         huge)
             # custom your own build here
