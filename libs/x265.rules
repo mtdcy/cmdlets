@@ -45,6 +45,9 @@ libs_build() {
     # -Wl,-Bsymbolic: fix relocation R_AARCH64_ADR_PREL_PG_HI21 against symbol `x265_entropyStateBits'
     #is_linux && export LDFLAGS+=" -Wl,-Bsymbolic" || true
 
+    # threading.h:99:31: error: 'usleep' was not declared in this scope; did you mean 'sleep'?
+    libs.requires -D_GNU_SOURCE
+
     main_args=(
         -DEXTRA_LINK_FLAGS=-L.
         -DENABLE_SHARED=OFF
