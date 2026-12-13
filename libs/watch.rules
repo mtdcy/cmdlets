@@ -1,12 +1,14 @@
 # Executes a program periodically, showing output fullscreen
 
 # shellcheck disable=SC2034
+libs_targets=(linux darwin)
+
 libs_lic="GPLv2+|LGPLv2.1+"
 libs_ver=4.0.8
 libs_rev=1
 libs_url=https://gitlab.com/procps-ng/procps/-/archive/v$libs_ver/procps-v$libs_ver.tar.bz2
 libs_sha=464f16b84d32475f9b12205d419447688e3a079200c392d3d316a75c3c262140
-libs_dep=( ncurses )
+libs_dep=(ncurses)
 
 libs_args=(
     --disable-option-checking
@@ -22,7 +24,7 @@ libs_args=(
 )
 
 # from homebrew
-is_darwin && libs_args+=( --disable-pidwait )
+is_darwin && libs_args+=(--disable-pidwait)
 
 is_darwin && libs_patches=(
     # guard `SIGPOLL` to fix build on macOS, upstream pr ref, https://gitlab.com/procps-ng/procps/-/merge_requests/246
