@@ -1,10 +1,10 @@
 # Library for manipulating JPEG-2000 images
 
 # shellcheck disable=SC2034
-libs_ver=4.3.0
+libs_ver=4.3.1
 libs_rev=1
 libs_url=https://github.com/jasper-software/jasper/releases/download/version-$libs_ver/jasper-$libs_ver.tar.gz
-libs_sha=c7f3f2678696fd9479c10ccacc3d8239993a11d9d5e909f9e1b93a20298802f1
+libs_sha=db46f2dd921728a445ecbe278b4e7e4781fd05fded093744474aadb02835f2ec
 libs_dep=(libjpeg-turbo)
 
 # configure args
