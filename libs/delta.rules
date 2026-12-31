@@ -4,10 +4,10 @@
 libs_desc="A syntax-highlighting pager for git, diff, grep, and blame output"
 
 libs_lic='MIT'
-libs_ver=0.26.1
+libs_ver=0.26.2
 libs_rev=1
 libs_url=https://github.com/dandavison/delta/archive/refs/tags/$libs_ver.tar.gz
-libs_sha=f0c866b10388d726955b25ba5009e6244cfaa40fd3ed91896de6ed537459116c
+libs_sha=4829d8371355dd4c6e85823b5de7fd303dec024295164881157c1d557d32eaf6
 
 libs_deps=(zlib libgit2 pcre2 oniguruma)
 
